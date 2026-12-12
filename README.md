@@ -24,16 +24,6 @@ I work on **AI-native software delivery**: AI agents do the work from requiremen
 | Evaluation and observability | Agent permissions | Critical infrastructure |
 | Human-in-the-loop design | Supply chain risks | Legacy system integration |
 
-## Currently building
-
-**agentic-sdlc-security-lab**: a deliberately vulnerable AI software factory. Each stage has one attack and one defense.
-
-- [ ] Indirect prompt injection through issues
-- [ ] Hallucinated packages (slopsquatting)
-- [ ] Agents that change tests to make them pass
-- [ ] Over-privileged deploy credentials
-- [ ] Tool poisoning in MCP servers
-
 ## Tech I work with
 
 **Languages**
